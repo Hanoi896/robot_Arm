@@ -1,0 +1,42 @@
+{
+    "name": "root",
+    "metadata": {
+        "timer_format_version": "0.1.0",
+        "start_time_seconds": "1757122962",
+        "python_version": "3.10.11 | packaged by Anaconda, Inc. | (main, May 16 2023, 00:55:32) [MSC v.1916 64 bit (AMD64)]",
+        "command_line_arguments": "C:\\Users\\user\\anaconda3\\envs\\mlagents\\Scripts\\mlagents-learn config/robot_config.yaml --run-id=VICTORY --resume",
+        "mlagents_version": "1.1.0",
+        "mlagents_envs_version": "1.1.0",
+        "communication_protocol_version": "1.5.0",
+        "pytorch_version": "2.8.0+cpu",
+        "numpy_version": "1.23.5",
+        "end_time_seconds": "1757123028"
+    },
+    "total": 66.52993049999986,
+    "count": 1,
+    "self": 0.010781599999518221,
+    "children": {
+        "run_training.setup": {
+            "total": 0.13747120000016366,
+            "count": 1,
+            "self": 0.13747120000016366
+        },
+        "TrainerController.start_learning": {
+            "total": 66.38167770000018,
+            "count": 1,
+            "self": 0.00014480000027106144,
+            "children": {
+                "TrainerController._reset_env": {
+                    "total": 66.38151259999995,
+                    "count": 1,
+                    "self": 66.38151259999995
+                },
+                "TrainerController._save_models": {
+                    "total": 2.029999996011611e-05,
+                    "count": 1,
+                    "self": 2.029999996011611e-05
+                }
+            }
+        }
+    }
+}

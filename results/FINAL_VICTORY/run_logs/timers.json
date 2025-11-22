@@ -1,0 +1,42 @@
+{
+    "name": "root",
+    "metadata": {
+        "timer_format_version": "0.1.0",
+        "start_time_seconds": "1757474487",
+        "python_version": "3.8.13 (default, Oct 19 2022, 22:38:03) [MSC v.1916 64 bit (AMD64)]",
+        "command_line_arguments": "C:\\Users\\user\\anaconda3\\envs\\mlagents\\Scripts\\mlagents-learn config/robot_config.yaml --run-id=FINAL_VICTORY --env=Build/RobotArm.exe",
+        "mlagents_version": "0.27.0",
+        "mlagents_envs_version": "0.27.0",
+        "communication_protocol_version": "1.5.0",
+        "pytorch_version": "2.4.1+cpu",
+        "numpy_version": "1.23.5",
+        "end_time_seconds": "1757474587"
+    },
+    "total": 99.88932,
+    "count": 1,
+    "self": 10.019266200000004,
+    "children": {
+        "run_training.setup": {
+            "total": 0.2728262000000008,
+            "count": 1,
+            "self": 0.2728262000000008
+        },
+        "TrainerController.start_learning": {
+            "total": 89.5972276,
+            "count": 1,
+            "self": 0.00024700000000166256,
+            "children": {
+                "TrainerController._reset_env": {
+                    "total": 89.5969234,
+                    "count": 1,
+                    "self": 89.5969234
+                },
+                "TrainerController._save_models": {
+                    "total": 5.72000000005346e-05,
+                    "count": 1,
+                    "self": 5.72000000005346e-05
+                }
+            }
+        }
+    }
+}
